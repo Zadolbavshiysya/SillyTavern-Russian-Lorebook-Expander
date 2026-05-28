@@ -1,0 +1,8 @@
+{
+    "display_name": "Russian Lorebook Expander",
+    "loading_order": 11,
+    "js": "index.js",
+    "author": "Zadolbavshiysya",
+    "version": "1.0.0",
+    "description": "Незримо расширяет ключи лорбуков для русского языка, автоматически подхватывая любые падежи и окончания слов во время генерации."
+}
